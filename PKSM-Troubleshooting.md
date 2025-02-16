@@ -20,7 +20,7 @@ Please make sure you put a `/` on the end of your server address, also check tha
 If you followed the guide and it still doesn't work, [see this](./Server-Troubleshooting#my-gpss-database-is-blank)
 
 ## PKSM says my Pokemon is illegal, but PKHeX says it isn't. 
-This could be a number of things, but the likely case is that the PKHeX Core in Local GPSS is out of date and needs to be updated, you'll need to be a developer (or ask one **POLITELY** and whatever you do, **DO NOT BOTHER THE PKHEX DEVELOPERS!**) to fix this, sorry.
+This could be a number of things, but the likely case is that the PKHeX Core in Local GPSS is out of date and needs to be updated, you'll need to be a developer (or ask one **POLITELY** and whatever you do, **DO NOT BOTHER THE PKHEX DEVELOPERS!**, they are not involved whatsoever with PKSM or local-gpss, and you will get banned from their server and (likely FlagBrew's server) if you do.) to fix this, sorry.
 
 ## My error isn't listed here or this guide didn't help.
 If you weren't able to resolve your issue, please join the [FlagBrew discord](https://discord.gg/bGKEyfY) and ask for assistance in the `#gpss-general` channel.
