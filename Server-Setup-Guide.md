@@ -1,5 +1,3 @@
-## Setup Guide
-
 To get started with Local GPSS, head to the [latest release](https://github.com/FlagBrew/local-gpss/releases/latest), and grab the zip file pertaining to your operating system:
 
 - Windows: win64.zip
