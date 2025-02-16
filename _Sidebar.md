@@ -1,7 +1,7 @@
 # Setup Guide
 - [The Server](./Server-Setup-Guide)
   - [Using gpss.db](./Using-the-GPSS-Backup-Database)
-- PKSM (coming soon)
+- [PKSM](./PKSM-Setup)
 
 # Troubleshooting
 - The Server (coming soon)
