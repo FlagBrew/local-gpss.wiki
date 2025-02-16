@@ -1,2 +1,2 @@
 # Setup Guide
-- [The Server](./Setup-Guide)
+- [The Server](./Server-Setup-Guide)
