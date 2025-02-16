@@ -97,7 +97,7 @@ info: Microsoft.Hosting.Lifetime[0]
 
 If you do, then you're almost good to move onto configuring PKSM to use Local GPSS.
 
-If you don't, then you'll want to review the troubleshooting page (coming soon)
+If you don't, then you'll want to review the [troubleshooting page](./Server-Troubleshooting)
 
 ---
 
