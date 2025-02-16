@@ -92,6 +92,16 @@ info: Microsoft.Hosting.Lifetime[0]
       Hosting environment: Production
 ```
 
-If you do, then you're good to move onto configuring PKSM to use Local GPSS.
+If you do, then you're almost good to move onto configuring PKSM to use Local GPSS.
 
 If you don't, then you'll want to review the troubleshooting page (coming soon)
+
+---
+
+Before you can move onto PKSM, you'll need to make note of your server's IP.
+
+On windows, you can use the `ipconfig` command in command prompt, you'll want to find the `IPV4 Address` of the network adapter your computer is using (typically this'll start with `192.168`).
+
+On Linux/Mac, you can use `ip addr` and you'll be looking for `inet <ip here>/<notation here>` (for most home users, this would probably be `inet 192.168.x.x/24` replace `x.x` with the value you see)
+
+Make note of this IP address and now you can move onto configuring PKSM.
