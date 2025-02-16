@@ -77,6 +77,9 @@ Once you save the file, you should be good to go.
 
 For Windows, you can just double click on `local-gpss.exe` and it should run just fine, it'll open up a terminal with some output to indicate it is listening on the port you specified.
 
+>[!NOTE]
+> When you start the server for the first time on Windows, you'll likely get a firewall prompt asking you if you want to allow the application on the firewall, please click yes otherwise the firewall will block the application and PKSM won't be able to communicate with it.
+
 For Linux/Mac, you may need to mark the `local-gpss` binary as executable, you can use the terminal for this and run the command `chmod +x local-gpss`, or in some cases, you may be able to right click on the binary, click on properties, and mark it as executable from there.
 
 Additionally, it may not automatically open a terminal on Linux/Mac, so if you wanted to stop the server, you'd need to use something like `htop` to kill the process, to avoid having to do that, I recommend just launching the binary from the terminal.
