@@ -33,4 +33,4 @@ To test this, head over to the storage page on PKSM, and click the Cloud Button,
 
 ![1913-02-02_05-16-38 957_top](https://github.com/user-attachments/assets/0c20fb2a-5b6c-404f-8225-47372864e262)
 
-If you get an error, please check the troubleshooting page (coming soon) and if after that you still are unable to get it working, please join the [FlagBrew server](https://discord.gg/bGKEyfY) and ask for assistance in the `#gpss-general` channel.
+If you get an error, please check the [troubleshooting page](./PKSM-Troubleshooting) and if after that you still are unable to get it working, please join the [FlagBrew server](https://discord.gg/bGKEyfY) and ask for assistance in the `#gpss-general` channel.
