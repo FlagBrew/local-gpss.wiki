@@ -4,4 +4,5 @@
 - [PKSM](./PKSM-Setup)
 
 # Troubleshooting
-- The Server (coming soon)
+- [The Server](./Server-Troubleshooting)
+- PKSM (coming soon)
