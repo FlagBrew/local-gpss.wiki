@@ -1,3 +1,6 @@
+## I launched the application but a black window popped up and then disappeared
+This means that the program ran into a problem and didn't successfully start, to be able to grab the error log, please make sure to run the program within a terminal/command prompt window, this allows us to assist you should you be unable to resolve your issue through the troubleshooting page.
+
 ## I updated my appsettings.json but now the server won't start
 
 Make sure that your JSON isn't malformed, use https://jsonlint.com/ to validate the JSON, and correct any issues within it.
@@ -40,3 +43,15 @@ There's a possibility your firewall may be blocking the port, please use Google 
 
 It's also possible you may have entered the wrong IP into PKSM, please verify it before trying to mess with your firewall.
 
+## I get some weird error about https
+When you're configuring the URLs, make sure you use `HTTP` and not `HTTPS`. This means both in the appsettings.json and in PKSM.
+
+## My GPSS database is blank.
+If you didn't follow [the guide](./Using-the-GPSS-Backup-Database), please do so and then come back here if it still doesn't work.
+
+This could be caused by a few things, but the simplest explanation is likely that the gpss.db isn't in the directory that you're running the server from (see the section above about appsettings.json).
+
+Make sure that it is named `gpss.db` and not something like `gpss.db.1` or `gpss.db (1)`
+
+## My error isn't listed here or this guide didn't help.
+If you weren't able to resolve your issue, please join the [FlagBrew discord](https://discord.gg/bGKEyfY) and ask for assistance in the `#gpss-general` channel.
