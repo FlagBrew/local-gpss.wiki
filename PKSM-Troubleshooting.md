@@ -6,6 +6,9 @@ If you get an error that's something like this below:
 
 That means either you entered the wrong IP address, or the server isn't running, please verify the IP and make sure the server is running (and also check that it isn't blocked by your Firewall)
 
+## My 3DS freezes and never throws an error.
+It's likely you had a bad install of 10.1.3 installed, if you installed it before `Sat Feb 15 2025 18:00:00 GMT+0000`, you'll need to use FBI's QR scanner to scan the QR on the release page of PKSM to install the fixed version.
+
 ## I entered the server address, but get this error right away without any freezes
 ![1913-02-02_05-15-13 414_top](https://github.com/user-attachments/assets/2ce39268-16bd-4034-84fc-18b1e8131b9b)
 
