@@ -5,4 +5,4 @@
 
 # Troubleshooting
 - [The Server](./Server-Troubleshooting)
-- PKSM (coming soon)
+- [PKSM](./PKSM-Troubleshooting)
