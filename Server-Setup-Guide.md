@@ -3,14 +3,16 @@ To get started with Local GPSS, head to the [latest release](https://github.com/
 - Windows: win64.zip
 - Linux: linux64.zip 
 - Mac Intel: osx-x64.zip  
-- Mac M1: osx-arm64.zip 
+- Mac M1: ~~osx-arm64.zip~~ (use the osx-x64.zip)
 
 > [!WARNING]
 > Given these binaries are not signed, you may have an issue running this on a Mac, any executable that was not compiled on the Mac itself and that is not signed, will not be allowed to execute when downloaded from the internet, this is a security feature. To get around this you can clear the attributes on the executable that has it marked as downloaded from the internet. 
 >
-> To accomplish this, you can run `xattr -c local-gpss` inside the directory where the local-gpss binary is located. Keep in mind that this is bypassing a security feature, so don't do this for random applications you get off the internet or ones you don't trust.
+> To accomplish this, you can run `xattr -c local-gpss && xattr -c *.dll && xattr -c *.dylib` inside the directory where the local-gpss binary is located. Keep in mind that this is bypassing a security feature, so don't do this for random applications you get off the internet or ones you don't trust.
 >
 > Alternatively, you could always pull down the source code and compile it yourself, that way you can be certain that what you're running is 100% safe. 
+>
+> Also the ARM64 build would not work, because it isn't signed so Apple's Security Daemon thing, kept killing the arm64 build, but the x64 build ran fine, thanks Apple >_<
 
 Once you have it downloaded to the machine you intend to run it on, go ahead and extract the zip file, you should now have a folder that matches the name of the zip file you had downloaded (so for win64.zip, the folder would be called win64).
 
