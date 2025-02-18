@@ -107,6 +107,6 @@ Before you can move onto PKSM, you'll need to make note of your server's IP.
 
 On windows, you can use the `ipconfig` command in command prompt, you'll want to find the `IPV4 Address` of the network adapter your computer is using (typically this'll start with `192.168`).
 
-On Linux/Mac, you can use `ip addr` and you'll be looking for `inet <ip here>/<notation here>` (for most home users, this would probably be `inet 192.168.x.x/24` replace `x.x` with the value you see)
+On Linux/Mac, you can use `ip addr` or `ifconfig` and you'll be looking for `inet <ip here>/<notation here>` (for most home users, this would probably be `inet 192.168.x.x/24` replace `x.x` with the value you see)
 
 Make note of this IP address and now you can move onto configuring PKSM.
