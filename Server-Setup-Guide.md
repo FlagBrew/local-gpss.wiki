@@ -7,7 +7,7 @@ To get started with Local GPSS, head to the [latest release](https://github.com/
 - Linux: [linux64.zip](https://github.com/FlagBrew/local-gpss/releases/latest/download/linux64.zip)
 - Linux Arm64: [linux-arm64.zip](https://github.com/FlagBrew/local-gpss/releases/latest/download/linux-arm64.zip)
 - Mac Intel: [osx64.zip](https://github.com/FlagBrew/local-gpss/releases/latest/download/osx64.zip)
-- Mac M1: ~~osx-arm64.zip~~ (use the osx-x64.zip)
+- Mac M1: ~~osx-arm64.zip~~ (use the osx64.zip above)
 
 > [!WARNING]
 > Given these binaries are not signed, you may have an issue running this on a Mac, any executable that was not compiled on the Mac itself and that is not signed, will not be allowed to execute when downloaded from the internet, this is a security feature. To get around this you can clear the attributes on the executable that has it marked as downloaded from the internet.
