@@ -5,7 +5,8 @@ To get started with Local GPSS, head to the [latest release](https://github.com/
 
 - Windows: win64.zip
 - Linux: linux64.zip
-- Mac Intel: osx-x64.zip
+- Linux Arm64: linux-arm64.zip
+- Mac Intel: osx64.zip
 - Mac M1: ~~osx-arm64.zip~~ (use the osx-x64.zip)
 
 > [!WARNING]
