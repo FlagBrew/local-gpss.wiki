@@ -57,6 +57,21 @@ Program will now bind to an actual IP address instead of all IP addresses (0.0.0
 
 Also, your 3DS and Server must be on the same network, if they are not (say you have two different routers), then it will not work. You're welcome to try however, but good luck with the [double NAT](https://www.youtube.com/watch?v=sXr26keSzOY)
 
+Essentially you want your network to be like this:
+
+![image](https://github.com/user-attachments/assets/1099f3f3-e759-4351-a04a-ac637424f84f)
+
+
+However, you can also get away with this:
+
+![image](https://github.com/user-attachments/assets/5b9a21a0-a595-41c1-94ac-bcf83b4d81f1)
+
+But it won't work if your network is like this:
+
+![image](https://github.com/user-attachments/assets/229051d6-3c69-4918-b69a-7b7f6736d13e)
+
+If this is your setup, then it won't work without special routing set-up, which is more advanced and complicated than the average user likely is used to and willing to put up with.
+
 ## I get some weird error about https
 ### 1.0.0
 When you're configuring the URLs, make sure you use `HTTP` and not `HTTPS`. This means both in the appsettings.json and in PKSM.
