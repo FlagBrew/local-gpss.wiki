@@ -1,12 +1,12 @@
 > [!NOTE]
 > These steps are designed to work for the latest version of Local GPSS, please make sure you are running the latest version before following them.
 
-To get started with Local GPSS, head to the [latest release](https://github.com/FlagBrew/local-gpss/releases/latest), and grab the zip file pertaining to your operating system:
+To get started with Local GPSS, head to the [latest release](https://github.com/FlagBrew/local-gpss/releases/latest), and grab the zip file pertaining to your operating system or click one of them below to directly download the latest version:
 
-- Windows: win64.zip
-- Linux: linux64.zip
-- Linux Arm64: linux-arm64.zip
-- Mac Intel: osx64.zip
+- Windows: [win64.zip](https://github.com/FlagBrew/local-gpss/releases/latest/download/win64.zip)
+- Linux: [linux64.zip](https://github.com/FlagBrew/local-gpss/releases/latest/download/linux64.zip)
+- Linux Arm64: [linux-arm64.zip](https://github.com/FlagBrew/local-gpss/releases/latest/download/linux-arm64.zip)
+- Mac Intel: [osx64.zip](https://github.com/FlagBrew/local-gpss/releases/latest/download/osx64.zip)
 - Mac M1: ~~osx-arm64.zip~~ (use the osx-x64.zip)
 
 > [!WARNING]
