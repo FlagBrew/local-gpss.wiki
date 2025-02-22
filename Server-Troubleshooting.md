@@ -55,6 +55,8 @@ It's also possible you may have entered the wrong IP into PKSM, please verify it
 ### 1.0.1 and later
 Program will now bind to an actual IP address instead of all IP addresses (0.0.0.0), but the firewall information remains the same
 
+Also, your 3DS and Server must be on the same network, if they are not (say you have two different routers), then it will not work. You're welcome to try however, but good luck with the [double NAT](https://www.youtube.com/watch?v=sXr26keSzOY)
+
 ## I get some weird error about https
 ### 1.0.0
 When you're configuring the URLs, make sure you use `HTTP` and not `HTTPS`. This means both in the appsettings.json and in PKSM.
