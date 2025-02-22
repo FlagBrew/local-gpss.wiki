@@ -1,4 +1,14 @@
-As part of the release of local-gpss, I also included a final snapshot database of the Pokemon from GPSS. To use this export, grab it from the 1.0.0 release or by [clicking here](https://github.com/FlagBrew/local-gpss/releases/download/v1.0.0/gpss.db)
+> [!NOTE]
+> These steps are designed to work for the latest version of Local GPSS, please make sure you are running the latest version before following them.
+
+## Automatic Download
+
+As part of the release of local-gpss, I also included a final snapshot database of the Pokemon from GPSS. When you launch Local GPSS for the first time, one of the prompts it will ask you, is if you want to download the gpss.db from GitHub, if you press `Y` it will automatically download the database for you. If you previously had a `gpss.db` and then upgraded to a newer version of Local GPSS, it will not prompt you to download the database.
+
+
+## Manual Download 
+In the case you already had a `gpss.db` before upgrading and wish to use this export, you can manually grab it from the 1.0.0 release or by [clicking here](https://github.com/FlagBrew/local-gpss/releases/download/v1.0.0/gpss.db)
+
 
 > [!CAUTION]
 > The server must not be running for this next part
