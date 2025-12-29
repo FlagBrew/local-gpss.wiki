@@ -4,11 +4,16 @@ This means that the program ran into a problem and didn't successfully start, to
 ### 1.0.1 and later
 Newer versions of Local GPSS should show you what error occurred and shouldn't automatically exit, you can then copy the error log if getting assistance.
 
+### 2.0.0
+A built in troubleshooter wizard is now provided when running in CLI mode, it'll go through your configuration to help fix common issues.
+
 ## I updated my appsettings.json but now the server won't start
 ### 1.0.0
 Make sure that your JSON isn't malformed, use https://jsonlint.com/ to validate the JSON, and correct any issues within it.
 ### 1.0.1 and later
 appsettings.json is no longer used, and instead a new config file `local-gpss.json` will be created after going through the setup wizard the first time you run it.
+### 2.0.0 and later
+`local-gpss.json` is no longer used and is replaced with `config.json`, the set-up wizard will create this for you, if you are using Docker, you will need to create one yourself.
 
 ## I get permission denied with my port
 ### 1.0.0
