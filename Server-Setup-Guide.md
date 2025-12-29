@@ -41,21 +41,22 @@ Additionally, it may not automatically open a terminal on Linux/Mac, so if you w
 
 Assuming you did everything right, you should be prompted with a set-up wizard in the terminal the first time you run it (or run a newer version than 1.0.0)
 
-The wizard will walk you setting up Local GPSS, and then you should see output like this (and everytime presumably you run Local GPSS)
-```text
-The API Url you should enter into PKSM is http://<IP>:<PORT>/
-info: Microsoft.Hosting.Lifetime[14]
-      Now listening on: http://<IP>:<PORT>
-info: Microsoft.Hosting.Lifetime[0]
-      Application started. Press Ctrl+C to shut down.
-info: Microsoft.Hosting.Lifetime[0]
-      Hosting environment: Development
-info: Microsoft.Hosting.Lifetime[0]
-      Content root path: /home/allen/RiderProjects/local-gpss
-info: Microsoft.Hosting.Lifetime[0]
-      Application is shutting down...
+Starting with version 2.0.0, the wizard will look like this:
+<img width="1339" height="610" alt="image" src="https://github.com/user-attachments/assets/e849e0d0-8967-4d52-a208-a3707b1742cb" />
 
+The wizard will walk you setting up Local GPSS, and then you should see output like this (and everytime presumably you run Local GPSS)
+
+If using standard mode, you'll see output like this in the terminal
+```text
+timestamp=2025-12-29T22:18:24.289436877Z level=info message="initiating database schema migration"
+timestamp=2025-12-29T22:18:24.307340301Z level=info message="database schema migration complete"
+timestamp=2025-12-29T22:18:24.307356251Z level=info message="Starting HTTP server on 0.0.0.0:8080"
 ```
+
+If using fancy mode, you'll see a screen like this:
+<img width="1344" height="606" alt="image" src="https://github.com/user-attachments/assets/48d81559-0ccc-4f16-bf73-7ed26a7bae2a" />
+
+
 
 If you don't, then you'll want to review the [troubleshooting page](./Server-Troubleshooting)
 
