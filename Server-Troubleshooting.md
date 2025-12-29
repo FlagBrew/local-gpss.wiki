@@ -4,7 +4,7 @@ This means that the program ran into a problem and didn't successfully start, to
 ### 1.0.1 and later
 Newer versions of Local GPSS should show you what error occurred and shouldn't automatically exit, you can then copy the error log if getting assistance.
 
-### 2.0.0
+### 2.0.0 and later
 A built in troubleshooter wizard is now provided when running in CLI mode, it'll go through your configuration to help fix common issues.
 
 ## I updated my appsettings.json but now the server won't start
