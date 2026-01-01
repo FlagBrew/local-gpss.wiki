@@ -92,5 +92,12 @@ This could be caused by a few things, but the simplest explanation is likely tha
 Make sure that it is named `gpss.db` and not something like `gpss.db.1` or `gpss.db (1)`
 ### 1.0.1 and later
 The setup wizard will have prompted you if you didn't have a `gpss.db` the first time you ran a version newer than 1.0.0. If you chose not to download it at the time, you will need to follow the manual instructions on [the guide](./Using-the-GPSS-Backup-Database#manual-download)
+
+## Server gives the error `GPSS Console Binary is missing from disk`
+This occurs if the GpssConsole binary is unable to be found by Local GPSS. When you download version 2.0.0 or later, inside the zip file you will find the local-gpss binary and a bin folder containing the GpssConsole binary. The bin folder **must** be placed next to the local-gpss binary and it *must* contain the GpssConsole binary within it for GPSS to function properly.
+
+Without it, you cannot run legality functions (legality check and auto legality) nor can you upload any Pokemon to GPSS.
+
+
 ## My error isn't listed here or this guide didn't help.
 If you weren't able to resolve your issue, please join the [FlagBrew discord](https://discord.gg/bGKEyfY) and ask for assistance in the `#gpss-general` channel.
